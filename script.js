@@ -69,7 +69,6 @@ if (menuToggle && navLinks) {
 }
 
 
-
 // ================= STICKY NAVBAR =================
 
 const navbar = document.getElementById("navbar");
@@ -97,7 +96,6 @@ window.addEventListener("scroll", updateNavbar, {
 updateNavbar();
 
 
-
 // ================= SCROLL REVEAL =================
 
 const revealElements = document.querySelectorAll(".reveal");
@@ -105,7 +103,6 @@ const revealElements = document.querySelectorAll(".reveal");
 const prefersReducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
 ).matches;
-
 
 if ("IntersectionObserver" in window && !prefersReducedMotion) {
 
@@ -134,7 +131,6 @@ if ("IntersectionObserver" in window && !prefersReducedMotion) {
 
     );
 
-
     revealElements.forEach(element => {
 
         revealObserver.observe(element);
@@ -153,7 +149,6 @@ if ("IntersectionObserver" in window && !prefersReducedMotion) {
 }
 
 
-
 // ================= ACTIVE NAVIGATION =================
 
 const pageSections = document.querySelectorAll(
@@ -163,7 +158,6 @@ const pageSections = document.querySelectorAll(
 const navigationLinks = document.querySelectorAll(
     ".nav-links a[href^='#']"
 );
-
 
 if ("IntersectionObserver" in window) {
 
@@ -201,7 +195,6 @@ if ("IntersectionObserver" in window) {
 
     );
 
-
     pageSections.forEach(section => {
 
         sectionObserver.observe(section);
@@ -209,7 +202,6 @@ if ("IntersectionObserver" in window) {
     });
 
 }
-
 
 
 // ================= VIDEO PLAYER =================
@@ -258,7 +250,6 @@ function openPortfolioVideo(button) {
 
     videoPlayer.src = videoPath;
 
-
     if (posterPath) {
 
         videoPlayer.poster = posterPath;
@@ -268,7 +259,6 @@ function openPortfolioVideo(button) {
         videoPlayer.removeAttribute("poster");
 
     }
-
 
     videoPlayer.load();
 
@@ -368,7 +358,6 @@ if (videoDialog) {
 }
 
 
-
 // ================= CURRENT COPYRIGHT YEAR =================
 
 const currentYear = document.getElementById("currentYear");
@@ -378,7 +367,6 @@ if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
 
 }
-
 
 
 // ================= CONSOLE MESSAGE =================

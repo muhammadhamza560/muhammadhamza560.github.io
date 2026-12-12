@@ -1660,3 +1660,160 @@ img {
     }
 
 }
+
+
+
+/* ================= MEDIA TEAM SECTION ================= */
+
+.media-team-card {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: 35px auto;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--card-bg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.media-team-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+    object-position: center;
+    background: var(--card-bg);
+}
+
+.media-team-caption {
+    padding: 16px 20px;
+    text-align: center;
+}
+
+.media-team-caption h3 {
+    margin: 0 0 6px;
+    font-size: 1.2rem;
+}
+
+.media-team-caption p {
+    margin: 0;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .media-team-card {
+        max-width: 92%;
+        margin: 25px auto;
+        border-radius: 14px;
+    }
+
+    .media-team-card img {
+        max-height: 520px;
+    }
+
+    .media-team-caption {
+        padding: 14px;
+    }
+
+}
+
+
+
+
+/* ================= CERTIFICATE SECTION ================= */
+
+.certificate-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: 30px;
+    align-items: center;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: var(--card-bg);
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.18);
+}
+
+.certificate-preview {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.certificate-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+}
+
+.certificate-preview:hover img { transform: scale(1.025); }
+
+.certificate-open {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: #fff;
+    background: rgba(8, 18, 35, 0.88);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.certificate-details h3 {
+    margin: 8px 0 12px;
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+
+.certificate-details > p:not(.project-type) {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .certificate-card { grid-template-columns: 1fr; padding: 15px; }
+}
+
+
+/* ================= REQUESTED PORTFOLIO UPDATES ================= */
+.hero-intro-large {
+    display: inline-block;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    font-size: clamp(1.35rem, 2.6vw, 2.15rem);
+    line-height: 1.25;
+    letter-spacing: clamp(1px, 0.25vw, 3px);
+    font-weight: 900;
+    color: var(--cyan);
+    text-shadow: 0 0 22px rgba(103, 232, 249, 0.18);
+}
+
+.video-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.video-info {
+    order: 1;
+}
+
+.video-thumbnail {
+    order: 2;
+}
+
+@media (max-width: 480px) {
+    .hero-intro-large {
+        font-size: clamp(1.15rem, 5.2vw, 1.55rem);
+        letter-spacing: 1px;
+    }
+}
